@@ -1,0 +1,8 @@
+{
+  "versionName": "1.5",
+  "versionCode": 7,
+  "apkUrl": "https://raw.githubusercontent.com/tuturwengitv-max/dias-updates/main/Dias.apk",
+  "sha256": "b7925c1925842b4d049d89e9d11911952e7df159f66b29b973a9dfacc54feef1",
+  "size": 123968,
+  "notes": "Dias 1.5: perbaikan tampilan Hari ini agar tidak tumpang tindih, halaman Pengaturan, Cek Update, panduan baterai, dan catatan crash lokal."
+}
