@@ -1,8 +1,1 @@
-{
-  "versionName": "1.5",
-  "versionCode": 7,
-  "apkUrl": "https://raw.githubusercontent.com/tuturwengitv-max/dias-updates/main/Dias.apk",
-  "sha256": "b7925c1925842b4d049d89e9d11911952e7df159f66b29b973a9dfacc54feef1",
-  "size": 123968,
-  "notes": "Dias 1.5: perbaikan tampilan Hari ini agar tidak tumpang tindih, halaman Pengaturan, Cek Update, panduan baterai, dan catatan crash lokal."
-}
+{"apkUrl":"https://raw.githubusercontent.com/tuturwengitv-max/dias-updates/main/Dias.apk","notes":"Dias 1.6: perbaikan glitch layar yang sekilas melompat/kedip saat menekan tombol atau input apa pun, termasuk Minum air, checklist, dan Pengaturan.","sha256":"ba9d504c1237200e9c3c0dca2bd53082be408078f9119d4edda188383e7b6e84","size":123968,"versionCode":8,"versionName":"1.6"}
